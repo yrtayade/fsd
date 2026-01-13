@@ -1,0 +1,41 @@
+.container
+{
+    position: relative;
+    width: 50%;
+    background-color: red;
+}
+.image
+{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.overlay
+{
+    position: absolute;
+    bottom: 100%;
+    left: 0;
+    right: 0;
+    background-color: rgba(16, 16, 17, 0.511);
+    height: 0;
+    transition: 0.5s;
+    overflow: hidden;
+}
+
+.container:hover .overlay
+{
+   bottom: 0;
+   height: 100%; 
+}
+
+.text
+{
+    color: #fff;
+    font-size: 60px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}

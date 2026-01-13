@@ -1,0 +1,41 @@
+.box1
+{
+    background-color: yellow;
+    height: 600px;
+}
+
+/* Media CSS/ Query */
+
+@media screen and (max-width:600px)
+{
+    .box1
+    {
+        background-color: red;
+        height: 600px;
+    }
+} 
+
+.text
+{
+    width
+    height
+    padding
+    margin
+    background-color: ;
+    background: linear-gradient();
+    position: ;
+    background-position: ;
+    background-size: ;
+    background-attachment: 
+    font-size: ;
+    color: ;
+    line-height: ;
+    letter-spacing: ;
+    transform: translate();
+    transition: ;
+    :hover
+    border
+    border-radius
+    box-shadow
+    display
+}

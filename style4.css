@@ -1,0 +1,54 @@
+*
+{
+    margin: 0;
+}
+
+.box1
+{
+    background: linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)), url("images/slide-1.jpg");
+   
+}
+.box2
+{
+    background: linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)), url("images/slide-2.jpg");
+   
+}
+.box3
+{
+    background: linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)), url("images/slide-3.jpg");
+   
+}
+.box4
+{
+    background: linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)), url("images/team.jpg");
+   
+}
+.box
+{
+    height: 600px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    background-attachment: fixed;
+}
+.heading
+{
+    width: 400px;
+    
+    font-size: 100px;
+    padding: 50px;
+    text-align: center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #fff;
+}
+
+@media screen and (max-width: 600px)
+{
+    .heading
+    {
+        font-size: 20px;
+    }
+}
